@@ -1,6 +1,11 @@
 local logger = require("logger")
 local SafeMode = require("safemode")
 
+-- load plugin translations into KOReader's gettext before any module caches translated strings
+pcall(function()
+    require("util.i18n").load()
+end)
+
 -- load Kindle Fetch, or SafeMode's menu where it fails, so a broken update can be fixed without copying over USB
 local loaded, KindleFetch = xpcall(require, debug.traceback, "kindlefetch")
 if loaded and type(KindleFetch) ~= "table" then
