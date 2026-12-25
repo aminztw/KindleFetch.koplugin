@@ -1,0 +1,2004 @@
+# Traditional Chinese translation for KindleFetch.koplugin.
+# Copyright (C) 2026 KindleFetch contributors
+# This file is distributed under the same license as the KindleFetch package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: KindleFetch 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 11:34+0800\n"
+"PO-Revision-Date: 2026-12-25 10:10+0800\n"
+"Last-Translator: \n"
+"Language-Team: Traditional Chinese <zh_TW@li.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: kindlefetch.koplugin/_meta.lua:3 kindlefetch.koplugin/kindlefetch.lua:110
+#: kindlefetch.koplugin/kindlefetch.lua:300
+#: kindlefetch.koplugin/safemode.lua:64
+msgid "Kindle Fetch"
+msgstr "Kindle Fetch"
+
+#: kindlefetch.koplugin/_meta.lua:5
+msgid "Download books from Library Genesis, Internet Archive, Project Gutenberg, Z-Library and your own libraries."
+msgstr "從 Library Genesis、Internet Archive、Project Gutenberg、Z-Library 以及你自己的書庫下載書籍。"
+
+#: kindlefetch.koplugin/api/downloader.lua:180
+msgid "Finding a download link..."
+msgstr "正在尋找下載連結…"
+
+#: kindlefetch.koplugin/api/downloader.lua:263
+#: kindlefetch.koplugin/api/transfer.lua:242
+msgid "Waiting for Wi-Fi..."
+msgstr "正在等待 Wi-Fi…"
+
+#: kindlefetch.koplugin/api/downloader.lua:286
+msgid "“%1” is already downloading, so wait for it to finish, or choose another folder"
+msgstr "「%1」正在下載中，請等待完成或選擇其他資料夾"
+
+#: kindlefetch.koplugin/api/downloader.lua:354
+msgid "%1 already exists."
+msgstr "%1 已存在。"
+
+#: kindlefetch.koplugin/api/downloader.lua:355
+msgid "Overwrite"
+msgstr "覆寫"
+
+#: kindlefetch.koplugin/api/gutenbergsearch.lua:241
+msgid "%1 doesn't have this book as %2, but trying again will download it as %3"
+msgstr "%1 沒有此書的 %2 格式，但再試一次將改以 %3 格式下載"
+
+#: kindlefetch.koplugin/api/gutenbergsearch.lua:248
+#: kindlefetch.koplugin/api/opdssearch.lua:405
+msgid "%1 doesn't have this book as %2"
+msgstr "%1 沒有此書的 %2 格式"
+
+#: kindlefetch.koplugin/api/iasearch.lua:504
+msgid "%1 no longer has this book as %2"
+msgstr "%1 已不再提供此書的 %2 格式"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:255
+msgid "Trying %1 (mirror %2 of %3)..."
+msgstr "正在嘗試 %1（第 %2/%3 個鏡像站）…"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:263
+msgid "%1 is blocking automated requests right now."
+msgstr "%1 目前正在阻擋自動化請求。"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:265
+msgid "%1 says Library Genesis is too busy."
+msgstr "%1 表示 Library Genesis 目前過於忙碌。"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:267
+#: kindlefetch.koplugin/api/zlibaccount.lua:137
+msgid "%1 answered with an error (HTTP %2)."
+msgstr "%1 回傳錯誤（HTTP %2）。"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:271
+#: kindlefetch.koplugin/api/zlibaccount.lua:145
+msgid "%1 couldn't be found."
+msgstr "找不到 %1。"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:273
+#: kindlefetch.koplugin/api/zlibaccount.lua:147
+msgid "%1 didn't answer."
+msgstr "%1 沒有回應。"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:351
+msgid "%1 sent a page that isn't Library Genesis' results."
+msgstr "%1 傳回的頁面不是 Library Genesis 的搜尋結果。"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:390
+#: kindlefetch.koplugin/api/libgensearch.lua:575
+msgid "Library Genesis answered with an error (HTTP %1), try again later"
+msgstr "Library Genesis 回傳錯誤（HTTP %1），請稍後再試"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:392
+msgid "unexpected response from Library Genesis"
+msgstr "來自 Library Genesis 的非預期回應"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:428
+#: kindlefetch.koplugin/api/libgensearch.lua:617
+msgid "all Library Genesis mirrors failed"
+msgstr "所有 Library Genesis 鏡像站皆無法連線"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:536
+msgid "%1 had no download link for the book."
+msgstr "%1 沒有提供這本書的下載連結。"
+
+#: kindlefetch.koplugin/api/libgensearch.lua:550
+#: kindlefetch.koplugin/api/libgensearch.lua:584
+msgid "no Library Genesis download link found"
+msgstr "找不到 Library Genesis 的下載連結"
+
+#: kindlefetch.koplugin/api/multisearch.lua:66
+msgctxt "names of sites"
+msgid "%1 and %2"
+msgstr "%1 和 %2"
+
+#: kindlefetch.koplugin/api/opdssearch.lua:354
+#: kindlefetch.koplugin/api/transfer.lua:702
+msgid "%1 answered with an error (HTTP %2)"
+msgstr "%1 回傳錯誤（HTTP %2）"
+
+#: kindlefetch.koplugin/api/opdssearch.lua:357
+#: kindlefetch.koplugin/api/site.lua:101
+#: kindlefetch.koplugin/api/zlibsearch.lua:160
+msgid "unexpected response from %1"
+msgstr "來自 %1 的非預期回應"
+
+#: kindlefetch.koplugin/api/opdssearch.lua:463
+msgid "it didn't accept the username and password"
+msgstr "未接受該使用者名稱和密碼"
+
+#: kindlefetch.koplugin/api/opdssearch.lua:464
+msgid "it needs a username and password"
+msgstr "需要使用者名稱和密碼"
+
+#: kindlefetch.koplugin/api/opdssearch.lua:471
+msgid "The library"
+msgstr "書庫"
+
+#: kindlefetch.koplugin/api/opdssearch.lua:473
+msgid "%1. Try its address with https:// in front"
+msgstr "%1。請試著在網址前加上 https://"
+
+#: kindlefetch.koplugin/api/opdssearch.lua:475
+msgid "%1. Try its address with http:// in front"
+msgstr "%1。請試著在網址前加上 http://"
+
+#: kindlefetch.koplugin/api/opdssearch.lua:480
+msgid "nothing answered at %1. Check the address, that the library is running, and that this device is on its network"
+msgstr "%1 沒有回應。請檢查網址、確認書庫正在執行，並確認此裝置位於相同網路"
+
+#: kindlefetch.koplugin/api/opdssearch.lua:524
+msgid "there's no OPDS catalogue at that address"
+msgstr "該網址沒有 OPDS 目錄"
+
+#: kindlefetch.koplugin/api/opdssearch.lua:529
+msgid "the OPDS catalogue at that address can't be searched"
+msgstr "該網址的 OPDS 目錄無法搜尋"
+
+#: kindlefetch.koplugin/api/site.lua:99
+msgid "%1 answered with an error (HTTP %2), try again later"
+msgstr "%1 回傳錯誤（HTTP %2），請稍後再試"
+
+#: kindlefetch.koplugin/api/transfer.lua:70
+msgid "books can't be saved in %1, as it's full, so make some room or choose another folder"
+msgstr "書籍無法儲存至 %1，因為空間已滿，請釋出空間或選擇其他資料夾"
+
+#: kindlefetch.koplugin/api/transfer.lua:85
+msgid "books can't be saved in %1, as %2, so choose another folder"
+msgstr "書籍無法儲存至 %1，因為%2，請選擇其他資料夾"
+
+#: kindlefetch.koplugin/api/transfer.lua:187
+#: kindlefetch.koplugin/api/transfer.lua:288
+msgid "Waiting for %1..."
+msgstr "正在等待 %1…"
+
+#: kindlefetch.koplugin/api/transfer.lua:331
+msgid "download failed and could not be tried again"
+msgstr "下載失敗且無法重試"
+
+#: kindlefetch.koplugin/api/transfer.lua:365
+msgid "%1 stopped sending the book (%2)"
+msgstr "%1 停止傳送書籍（%2）"
+
+#: kindlefetch.koplugin/api/transfer.lua:404
+msgid "the file that downloaded doesn't match the one listed, and may be damaged"
+msgstr "下載的檔案與清單上的不符，可能已損毀"
+
+#: kindlefetch.koplugin/api/transfer.lua:420
+msgid "%1 sent a web page rather than the book, try again later"
+msgstr "%1 傳回的是網頁而非書籍，請稍後再試"
+
+#: kindlefetch.koplugin/api/transfer.lua:424
+msgid "the file that downloaded isn't the %1 it should be"
+msgstr "下載的檔案不是預期的 %1 格式"
+
+#: kindlefetch.koplugin/api/transfer.lua:431
+msgid "the file that downloaded stops partway, so it's damaged"
+msgstr "下載的檔案中途截斷，因此已損毀"
+
+#: kindlefetch.koplugin/api/transfer.lua:442
+msgid "Checking the book..."
+msgstr "正在檢查書籍…"
+
+#: kindlefetch.koplugin/api/transfer.lua:504
+msgid "The Wi-Fi may need logging into, trying again..."
+msgstr "Wi-Fi 可能需要登入，正在重試…"
+
+#: kindlefetch.koplugin/api/transfer.lua:505
+msgid "The connection dropped, trying again..."
+msgstr "連線中斷，正在重試…"
+
+#: kindlefetch.koplugin/api/transfer.lua:551
+msgid "there isn't enough room for it in %1, so make some or choose another folder"
+msgstr "%1 空間不足，請釋出空間或選擇其他資料夾"
+
+#: kindlefetch.koplugin/api/transfer.lua:567
+msgid "Stalled at %1%, retrying..."
+msgstr "停滯在 %1%，正在重試…"
+
+#: kindlefetch.koplugin/api/transfer.lua:569
+#, lua-format
+msgid "%d%% · %s of about %s"
+msgstr "%d%% · %s / 約 %s"
+
+#: kindlefetch.koplugin/api/transfer.lua:569
+#, lua-format
+msgid "%d%% · %s / %s"
+msgstr "%d%% · %s / %s"
+
+#: kindlefetch.koplugin/api/transfer.lua:580
+msgid "Stalled at %1, retrying..."
+msgstr "停滯在 %1，正在重試…"
+
+#: kindlefetch.koplugin/api/transfer.lua:622
+msgid "the file that downloaded is bigger than the one sent, and may be damaged"
+msgstr "下載的檔案比伺服器傳送的大，可能已損毀"
+
+#: kindlefetch.koplugin/api/transfer.lua:687
+msgid "%1 sent an empty file, try again later"
+msgstr "%1 傳回了空檔案，請稍後再試"
+
+#: kindlefetch.koplugin/api/transfer.lua:697
+msgid "%1 no longer has this book, so search for it again"
+msgstr "%1 已不再提供這本書，請重新搜尋"
+
+#: kindlefetch.koplugin/api/transfer.lua:701
+msgid "%1 is too busy to send books right now, try again in a few minutes"
+msgstr "%1 目前過於忙碌無法傳送書籍，請幾分鐘後再試"
+
+#: kindlefetch.koplugin/api/transfer.lua:719
+msgid "download process ended unexpectedly"
+msgstr "下載程序非預期結束"
+
+#: kindlefetch.koplugin/api/transfer.lua:742
+msgid "could not save the book"
+msgstr "無法儲存書籍"
+
+#: kindlefetch.koplugin/api/urlapi.lua:180
+msgid "no mirrors listed"
+msgstr "未列出任何鏡像站"
+
+#: kindlefetch.koplugin/api/urlapi.lua:194
+msgid "Looking up %1 mirrors..."
+msgstr "正在查詢 %1 鏡像站…"
+
+#: kindlefetch.koplugin/api/urlapi.lua:231
+msgid "the sites the mirrors are looked up on couldn't be connected to securely (%1)"
+msgstr "無法與鏡像站查詢來源建立安全連線（%1）"
+
+#: kindlefetch.koplugin/api/urlapi.lua:235
+msgid "the sites the mirrors are looked up on couldn't be connected to securely (%1): check the device's date and time"
+msgstr "無法與鏡像站查詢來源建立安全連線（%1）：請檢查裝置的日期與時間"
+
+#: kindlefetch.koplugin/api/urlapi.lua:241
+msgid "the mirrors couldn't be looked up (%1)"
+msgstr "無法查詢鏡像站（%1）"
+
+#: kindlefetch.koplugin/api/zlibaccount.lua:67
+msgid "Z-Library says: %1"
+msgstr "Z-Library 回應：%1"
+
+#: kindlefetch.koplugin/api/zlibaccount.lua:67
+#: kindlefetch.koplugin/api/zlibaccount.lua:134
+#: kindlefetch.koplugin/api/zlibaccount.lua:191
+msgid "unexpected response from Z-Library"
+msgstr "來自 Z-Library 的非預期回應"
+
+#: kindlefetch.koplugin/api/zlibaccount.lua:90
+msgid "Trying %1 (address %2 of %3)..."
+msgstr "正在嘗試 %1（第 %2/%3 個網址）…"
+
+#: kindlefetch.koplugin/api/zlibaccount.lua:133
+msgid "Z-Library answered with an error (HTTP %1), try again later"
+msgstr "Z-Library 回傳錯誤（HTTP %1），請稍後再試"
+
+#: kindlefetch.koplugin/api/zlibaccount.lua:138
+msgid "%1 answered with something other than Z-Library's API."
+msgstr "%1 回傳的內容不是 Z-Library 的 API。"
+
+#: kindlefetch.koplugin/api/zlibaccount.lua:168
+msgid "Z-Library didn't answer"
+msgstr "Z-Library 沒有回應"
+
+#: kindlefetch.koplugin/api/zlibsearch.lua:190
+msgid "Z-Library lets this account download %1 books a day, which it has today, so try again tomorrow"
+msgstr "Z-Library 限制此帳號每天最多下載 %1 本書，今日額度已用完，請明天再試"
+
+#: kindlefetch.koplugin/api/zlibsearch.lua:214
+msgid "Z-Library didn't give a download link"
+msgstr "Z-Library 未提供下載連結"
+
+#: kindlefetch.koplugin/kindlefetch.lua:116
+#: kindlefetch.koplugin/kindlefetch.lua:122
+msgid "Kindle Fetch: search %1"
+msgstr "Kindle Fetch：搜尋 %1"
+
+#: kindlefetch.koplugin/kindlefetch.lua:209
+#: kindlefetch.koplugin/kindlefetch.lua:353
+msgid "More by this author"
+msgstr "此作者的更多書籍"
+
+#: kindlefetch.koplugin/kindlefetch.lua:275
+#: kindlefetch.koplugin/ui/errorfixes.lua:114
+msgid "Checking for updates..."
+msgstr "正在檢查更新…"
+
+#: kindlefetch.koplugin/kindlefetch.lua:306
+#: kindlefetch.koplugin/ui/searchbox.lua:102
+#: kindlefetch.koplugin/ui/searchbox.lua:347
+msgid "Search"
+msgstr "搜尋"
+
+#: kindlefetch.koplugin/kindlefetch.lua:315
+msgid "Downloads (%1)"
+msgstr "下載（%1）"
+
+#: kindlefetch.koplugin/kindlefetch.lua:315
+#: kindlefetch.koplugin/ui/downloadlist.lua:31
+msgid "Downloads"
+msgstr "下載"
+
+#: kindlefetch.koplugin/kindlefetch.lua:322
+msgid "Settings"
+msgstr "設定"
+
+#: kindlefetch.koplugin/kindlefetch.lua:328
+#: kindlefetch.koplugin/ui/errorfixes.lua:111
+msgid "Check for updates"
+msgstr "檢查更新"
+
+#: kindlefetch.koplugin/kindlefetch.lua:335
+msgid "Diagnostics"
+msgstr "診斷"
+
+#: kindlefetch.koplugin/kindlefetch.lua:342
+#: kindlefetch.koplugin/ui/feedback.lua:237
+msgid "Send feedback"
+msgstr "傳送意見回饋"
+
+#: kindlefetch.koplugin/kindlefetch.lua:368
+msgid "Nothing downloaded since KOReader opened"
+msgstr "開啟 KOReader 後尚未下載任何書籍"
+
+#: kindlefetch.koplugin/kindlefetch.lua:389
+msgid "No recent searches"
+msgstr "沒有最近的搜尋紀錄"
+
+#: kindlefetch.koplugin/kindlefetch.lua:409
+msgid "Recent searches"
+msgstr "最近搜尋"
+
+#: kindlefetch.koplugin/kindlefetch.lua:432
+#: kindlefetch.koplugin/ui/resultsview.lua:328
+msgid "%1: %2"
+msgstr "%1：%2"
+
+#: kindlefetch.koplugin/kindlefetch.lua:492
+msgid "Search Kindle Fetch"
+msgstr "搜尋 Kindle Fetch"
+
+#: kindlefetch.koplugin/kindlefetch.lua:529
+#: kindlefetch.koplugin/ui/resultsview.lua:394
+msgid "Choose sites…"
+msgstr "選擇站點…"
+
+#: kindlefetch.koplugin/kindlefetch.lua:555
+msgid "Enter a search term first"
+msgstr "請先輸入搜尋關鍵字"
+
+#: kindlefetch.koplugin/kindlefetch.lua:566
+#: kindlefetch.koplugin/ui/searchbox.lua:306
+#: kindlefetch.koplugin/ui/searchbox.lua:351
+msgid "Choose at least one site to search"
+msgstr "請至少選擇一個要搜尋的站點"
+
+#: kindlefetch.koplugin/kindlefetch.lua:581
+msgid "Choose at least one language in Kindle Fetch's settings first"
+msgstr "請先在 Kindle Fetch 的設定中至少選擇一種語言"
+
+#: kindlefetch.koplugin/kindlefetch.lua:582
+msgid "Choose at least one file type in Kindle Fetch's settings first"
+msgstr "請先在 Kindle Fetch 的設定中至少選擇一種檔案類型"
+
+#: kindlefetch.koplugin/kindlefetch.lua:583
+msgid "Choose at least one book type in Kindle Fetch's settings first"
+msgstr "請先在 Kindle Fetch 的設定中至少選擇一種書籍類型"
+
+#: kindlefetch.koplugin/kindlefetch.lua:624
+msgid ""
+"Searching %1 for\n"
+"“%2”..."
+msgstr ""
+"正在 %1 中搜尋\n"
+"「%2」…"
+
+#: kindlefetch.koplugin/kindlefetch.lua:707
+#: kindlefetch.koplugin/ui/resultsview.lua:62
+msgid "%1 couldn't be searched"
+msgstr "無法搜尋 %1"
+
+#: kindlefetch.koplugin/kindlefetch.lua:747
+msgid "Change the search"
+msgstr "修改搜尋"
+
+#: kindlefetch.koplugin/kindlefetch.lua:765
+#: kindlefetch.koplugin/kindlefetch.lua:951
+msgid "Search failed: %1"
+msgstr "搜尋失敗：%1"
+
+#: kindlefetch.koplugin/kindlefetch.lua:765
+msgid ""
+"Search failed:\n"
+"%1"
+msgstr ""
+"搜尋失敗：\n"
+"%1"
+
+#: kindlefetch.koplugin/kindlefetch.lua:784
+msgid "%1 found no books for “%2”. Check the spelling, or choose other languages or file types."
+msgstr "%1 找不到符合「%2」的書籍。請檢查拼寫，或選擇其他語言與檔案類型。"
+
+#: kindlefetch.koplugin/kindlefetch.lua:785
+msgid "%1 found no books for “%2”. Check the spelling, or try fewer words."
+msgstr "%1 找不到符合「%2」的書籍。請檢查拼寫，或減少關鍵字。"
+
+#: kindlefetch.koplugin/kindlefetch.lua:804
+msgid "%1 listed 1 result, but it isn't in the languages and file types you've chosen."
+msgid_plural "%1 listed %2 results, but none in the languages and file types you've chosen."
+msgstr[0] "%1 列出了 %2 筆結果，但都不符合你選擇的語言與檔案類型。"
+
+#: kindlefetch.koplugin/kindlefetch.lua:815
+msgid "%1 doesn't have books in any of the file types you've chosen."
+msgid_plural "%1 don't have books in any of the file types you've chosen."
+msgstr[0] "%1 沒有任何符合你所選檔案類型的書籍。"
+
+#: kindlefetch.koplugin/kindlefetch.lua:832
+#: kindlefetch.koplugin/ui/resultsview.lua:371
+msgid "File types…"
+msgstr "檔案類型…"
+
+#: kindlefetch.koplugin/kindlefetch.lua:834
+#: kindlefetch.koplugin/ui/resultsview.lua:370
+msgid "Languages…"
+msgstr "語言…"
+
+#: kindlefetch.koplugin/kindlefetch.lua:844
+msgid "Keep searching"
+msgstr "繼續搜尋"
+
+#: kindlefetch.koplugin/kindlefetch.lua:862
+#: kindlefetch.koplugin/ui/connection.lua:28
+#: kindlefetch.koplugin/ui/errorfixes.lua:205
+msgid "Close"
+msgstr "關閉"
+
+#: kindlefetch.koplugin/kindlefetch.lua:935
+#: kindlefetch.koplugin/kindlefetch.lua:1079
+msgid "Searching %1..."
+msgstr "正在搜尋 %1…"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1052
+#: kindlefetch.koplugin/kindlefetch.lua:1175
+msgid "No more books found"
+msgstr "沒有找到更多書籍"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1080
+msgid "Loading more books..."
+msgstr "正在載入更多書籍…"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1134
+msgid "Loading more books failed: %1"
+msgstr "載入更多書籍失敗：%1"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1135
+msgid ""
+"Loading more books failed:\n"
+"%1"
+msgstr ""
+"載入更多書籍失敗：\n"
+"%1"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1152
+msgid "1 more book was found, but it isn't among those shown."
+msgid_plural "%1 more books were found, but none of them are among those shown."
+msgstr[0] "另外找到 %1 本書，但不在目前顯示的結果中。"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1166
+msgid "The next result isn't in the languages and file types chosen. Load more to keep looking."
+msgid_plural "None of the next %1 results are in the languages and file types chosen. Load more to keep looking."
+msgstr[0] "接下來的 %1 筆結果都不符合所選的語言與檔案類型。請載入更多以繼續尋找。"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1210
+msgid "Not now"
+msgstr "稍後再說"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1212
+#: kindlefetch.koplugin/ui/downloadprompt.lua:230
+msgid "Read now"
+msgstr "立即閱讀"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1228
+#: kindlefetch.koplugin/ui/bookfilter.lua:170
+#: kindlefetch.koplugin/ui/bookmenu.lua:162
+#: kindlefetch.koplugin/ui/downloadlist.lua:96
+#: kindlefetch.koplugin/ui/resultsview.lua:47
+msgid "Downloaded"
+msgstr "已下載"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1228
+msgid "Would you like to read it now?"
+msgstr "要現在閱讀嗎？"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1344
+msgid "Download failed: %1"
+msgstr "下載失敗：%1"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1344
+msgid "Download failed"
+msgstr "下載失敗"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1389
+msgid "Downloaded “%1”"
+msgstr "已下載「%1」"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1398
+msgid "Cancelled “%1”"
+msgstr "已取消「%1」"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1413
+msgid "Choose which book in “%1” to download, in Downloads"
+msgstr "請前往「下載」選擇要下載「%1」中的哪一本書"
+
+#: kindlefetch.koplugin/kindlefetch.lua:1414
+msgid "Couldn't download “%1”"
+msgstr "無法下載「%1」"
+
+#: kindlefetch.koplugin/safemode.lua:25
+msgid ""
+"Kindle Fetch can't install another version: %1\n"
+"\n"
+"Copy one over USB instead, from %2"
+msgstr ""
+"Kindle Fetch 無法安裝其他版本：%1\n"
+"\n"
+"請改用 USB 從 %2 複製安裝"
+
+#: kindlefetch.koplugin/safemode.lua:36
+msgid "see crash.log for why"
+msgstr "原因請參閱 crash.log"
+
+#: kindlefetch.koplugin/safemode.lua:49
+msgid "The versions to choose from can't be listed. Install the latest version of Kindle Fetch instead?"
+msgstr "無法列出可供選擇的版本。要改為安裝最新版本的 Kindle Fetch 嗎？"
+
+#: kindlefetch.koplugin/safemode.lua:51
+#: kindlefetch.koplugin/updater/pluginupdater.lua:666
+msgid "Install"
+msgstr "安裝"
+
+#: kindlefetch.koplugin/safemode.lua:68
+msgid "Kindle Fetch couldn't start"
+msgstr "Kindle Fetch 無法啟動"
+
+#: kindlefetch.koplugin/safemode.lua:70
+msgid ""
+"Kindle Fetch couldn't start: %1\n"
+"\n"
+"See crash.log for where."
+msgstr ""
+"Kindle Fetch 無法啟動：%1\n"
+"\n"
+"詳細位置請參閱 crash.log。"
+
+#: kindlefetch.koplugin/safemode.lua:74
+msgid "Choose another version"
+msgstr "選擇其他版本"
+
+#: kindlefetch.koplugin/settings/settings.lua:438
+msgid "Fiction"
+msgstr "虛構文學"
+
+#: kindlefetch.koplugin/settings/settings.lua:442
+msgid "Non-fiction"
+msgstr "非虛構類"
+
+#: kindlefetch.koplugin/settings/settings.lua:446
+#: kindlefetch.koplugin/settings/settingspage.lua:108
+msgid "Comics"
+msgstr "漫畫"
+
+#: kindlefetch.koplugin/settings/settings.lua:450
+msgid "Magazines"
+msgstr "雜誌"
+
+#: kindlefetch.koplugin/settings/settings.lua:454
+msgid "Scientific articles"
+msgstr "科學論文"
+
+#: kindlefetch.koplugin/settings/settings.lua:458
+msgid "Standards"
+msgstr "標準文件"
+
+#: kindlefetch.koplugin/settings/settings.lua:601
+msgid "Kindle Fetch's settings couldn't be saved"
+msgstr "無法儲存 Kindle Fetch 的設定"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:41
+msgid "1 day"
+msgid_plural "%1 days"
+msgstr[0] "%1 天"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:46
+msgid "Covers only show once a book is chosen, as showing them in the results needs KOReader v2024.11 or newer."
+msgstr "封面僅在選擇書籍後顯示，因為在搜尋結果中顯示封面需要 KOReader v2024.11 或更新版本。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:94
+#: kindlefetch.koplugin/ui/bookfilter.lua:267
+msgid "All"
+msgstr "全部"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:96
+msgid "All but %1"
+msgstr "除了 %1 以外的全部"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:104
+msgid "Ebooks"
+msgstr "電子書"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:112
+msgid "Documents"
+msgstr "文件"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:116
+msgid "Images"
+msgstr "圖片"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:120
+msgid "Web"
+msgstr "網頁"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:169
+#: kindlefetch.koplugin/settings/settingspage.lua:632
+msgid "Preferred Languages"
+msgstr "偏好語言"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:171
+msgid "The languages to look for books in. Books that don't say theirs are shown too."
+msgstr "要搜尋的書籍語言。未標示語言的書籍也會一併顯示。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:177
+#: kindlefetch.koplugin/settings/settingspage.lua:650
+msgid "Preferred File Types"
+msgstr "偏好檔案類型"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:179
+msgid "The types of file to look for, such as epub. Books only in other types aren't shown."
+msgstr "要搜尋的檔案類型，例如 epub。僅有其他類型的書籍不會顯示。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:185
+#: kindlefetch.koplugin/settings/settingspage.lua:664
+msgid "Preferred Book Types"
+msgstr "偏好書籍類型"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:187
+msgid "The kinds of book to look for on Library Genesis, the only site that tells them apart."
+msgstr "在 Library Genesis 上搜尋的書籍類型（唯一會區分書籍類型的站點）。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:193
+msgid "Show Book Covers"
+msgstr "顯示書籍封面"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:196
+msgid "Show covers beside the books found. Turn this off to download less."
+msgstr "在搜尋到的書籍旁顯示封面。關閉此選項可減少下載流量。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:204
+#: kindlefetch.koplugin/ui/librarysettings.lua:427
+msgid "Your Libraries"
+msgstr "你的書庫"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:206
+msgid "Your own books to search as well, from Calibre, Calibre-Web or any other OPDS catalogue."
+msgstr "一併搜尋你自己的書籍，支援 Calibre、Calibre-Web 或任何其他 OPDS 目錄。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:212
+msgid "Z-Library Account"
+msgstr "Z-Library 帳號"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:213
+msgid "Not logged in"
+msgstr "未登入"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:214
+msgid "Z-Library can only be searched with an account, which it limits to some downloads a day."
+msgstr "Z-Library 必須登入帳號才能搜尋，且每日下載次數有限制。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:220
+msgid "Download Folder"
+msgstr "下載資料夾"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:221
+msgid "Not found: %1"
+msgstr "找不到：%1"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:225
+msgid "%1 can't be found, so books go to %2 until it is. If it's on an SD card, check it's in."
+msgstr "找不到 %1，在此之前書籍將儲存至 %2。若位於 SD 卡上，請確認記憶卡已插入。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:229
+msgid "Where the books you download are saved."
+msgstr "下載書籍的儲存位置。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:235
+#: kindlefetch.koplugin/settings/settingspage.lua:239
+msgid "Keep Searches For"
+msgstr "搜尋快取保留時間"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:237
+msgid "How long a search is saved, to show again straight away, even without a connection."
+msgstr "搜尋結果的儲存時間，方便即使離線時也能立即再次顯示。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:245
+msgid "Clear Cache"
+msgstr "清除快取"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:246
+msgid "Forget the searches, covers and mirrors saved. Your books and settings are kept."
+msgstr "清除已儲存的搜尋紀錄、封面與鏡像站資訊。你的書籍與設定會保留。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:252
+msgid "Check for Updates Automatically"
+msgstr "自動檢查更新"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:254
+msgid "Look for a new version once a day. Nothing is installed without asking you."
+msgstr "每天檢查一次新版本。未經你的同意不會安裝任何更新。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:260
+#: kindlefetch.koplugin/updater/pluginupdater.lua:742
+msgid "Choose Version"
+msgstr "選擇版本"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:262
+msgid "v%1 after a restart"
+msgstr "重新啟動後為 v%1"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:266
+msgid "Install any version of Kindle Fetch, such as an older one that works better for you. It then stops checking for updates automatically, to stay on the one you chose."
+msgstr "安裝任何版本的 Kindle Fetch，例如對你來說運作較穩定的舊版本。安裝後會停止自動檢查更新，以維持在所選版本。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:276
+#: kindlefetch.koplugin/settings/settingspage.lua:279
+msgid "Advanced"
+msgstr "進階"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:277
+msgid "How Kindle Fetch reaches the sites, which only some networks need changed."
+msgstr "設定 Kindle Fetch 連線到站點的方式，僅部分網路環境需要調整。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:297
+msgid "Encrypted DNS"
+msgstr "加密 DNS"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:300
+msgid "Look sites up with Cloudflare, as your network may be blocking them. Needs curl 7.62 or newer."
+msgstr "透過 Cloudflare 查詢站點，以免被目前網路封鎖。需要 curl 7.62 或更新版本。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:310
+#: kindlefetch.koplugin/settings/settingspage.lua:398
+msgid "HTTP Proxy"
+msgstr "HTTP 代理伺服器"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:311
+msgid "Off"
+msgstr "關閉"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:312
+msgid "Reach every site through a proxy. The rest of KOReader goes through it too."
+msgstr "透過代理伺服器連線所有站點。KOReader 的其他功能也會一併使用。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:318
+#: kindlefetch.koplugin/settings/settingspage.lua:322
+msgid "Keep Mirrors For"
+msgstr "鏡像站保留時間"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:320
+msgid "How long the addresses found for a site are used before looking for new ones."
+msgstr "找到的站點網址在重新查詢前會持續使用的時間。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:331
+msgid "Kindle Fetch Settings"
+msgstr "Kindle Fetch 設定"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:378
+msgid "Only a proxy whose address starts with http:// can be used, e.g. http://proxy.example:8080"
+msgstr "僅可使用以 http:// 開頭的代理伺服器網址，例如 http://proxy.example:8080"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:383
+msgid "Enter the proxy's address, e.g. http://proxy.example:8080"
+msgstr "請輸入代理伺服器網址，例如 http://proxy.example:8080"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:389
+msgid "End the proxy's address with its port, from 1 to 65535, e.g. http://proxy.example:8080"
+msgstr "請在代理伺服器網址結尾加上連接埠（1 至 65535），例如 http://proxy.example:8080"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:399
+msgid "Kindle Fetch and KOReader go through it, as set in KOReader's network settings too."
+msgstr "Kindle Fetch 與 KOReader 都會透過此代理伺服器連線，與 KOReader 的網路設定共用。"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:407
+#: kindlefetch.koplugin/ui/downloadprogress.lua:87
+#: kindlefetch.koplugin/ui/downloadprompt.lua:213
+#: kindlefetch.koplugin/ui/feedback.lua:188
+#: kindlefetch.koplugin/ui/librarysettings.lua:218
+#: kindlefetch.koplugin/ui/librarysettings.lua:276
+#: kindlefetch.koplugin/ui/resultsview.lua:273
+#: kindlefetch.koplugin/ui/searchbox.lua:86
+#: kindlefetch.koplugin/ui/searchbox.lua:339
+#: kindlefetch.koplugin/ui/waitingmessage.lua:76
+#: kindlefetch.koplugin/ui/zliblogin.lua:71
+#: kindlefetch.koplugin/updater/curlupdater.lua:198
+#: kindlefetch.koplugin/updater/pluginupdater.lua:664
+msgid "Cancel"
+msgstr "取消"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:414
+msgid "Turn off"
+msgstr "關閉"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:424
+msgid "Turn on"
+msgstr "開啟"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:468
+msgid "Log out of Z-Library (%1)?"
+msgstr "要登出 Z-Library（%1）嗎？"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:469
+msgid "Log out"
+msgstr "登出"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:491
+#: kindlefetch.koplugin/ui/downloadprompt.lua:587
+msgid "Choose download folder"
+msgstr "選擇下載資料夾"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:497
+#: kindlefetch.koplugin/ui/downloadprompt.lua:593
+msgid "Books can't be downloaded to %1: %2"
+msgstr "書籍無法下載至 %1：%2"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:562
+msgid "Tick all"
+msgstr "全選"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:562
+msgid "Untick all"
+msgstr "取消全選"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:574
+msgid "%1 of %2"
+msgstr "%1 / %2"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:638
+msgid "Choose at least one language"
+msgstr "請至少選擇一種語言"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:656
+msgid "Choose at least one file type"
+msgstr "請至少選擇一種檔案類型"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:670
+msgid "Choose at least one book type"
+msgstr "請至少選擇一種書籍類型"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:678
+msgid "Clear the searches, mirrors and book covers that Kindle Fetch has saved?"
+msgstr "要清除 Kindle Fetch 已儲存的搜尋紀錄、鏡像站與書籍封面嗎？"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:679
+msgid "Clear"
+msgstr "清除"
+
+#: kindlefetch.koplugin/settings/settingspage.lua:685
+msgid "Cache cleared"
+msgstr "快取已清除"
+
+#: kindlefetch.koplugin/ui/bookchooser.lua:27
+msgid "Choose one of these %1 to download"
+msgstr "選擇以下 %1 本書之一進行下載"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:14
+msgid "Unknown"
+msgstr "未知"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:51
+msgid "Under 1 MB"
+msgstr "小於 1 MB"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:52
+msgid "1 to 10 MB"
+msgstr "1 至 10 MB"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:53
+msgid "10 to 100 MB"
+msgstr "10 至 100 MB"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:54
+msgid "Over 100 MB"
+msgstr "大於 100 MB"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:94
+#: kindlefetch.koplugin/ui/searchbox.lua:362
+msgid "Sites"
+msgstr "站點"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:105
+msgid "Languages"
+msgstr "語言"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:118
+msgid "File types"
+msgstr "檔案類型"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:125
+msgid "Book types"
+msgstr "書籍類型"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:133
+msgid "Years"
+msgstr "年份"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:141
+#, no-lua-format
+msgid "%1s"
+msgstr "%1 年代"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:150
+msgid "Sizes"
+msgstr "檔案大小"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:172
+msgid "Yes"
+msgstr "是"
+
+#: kindlefetch.koplugin/ui/bookfilter.lua:172
+msgid "No"
+msgstr "否"
+
+#: kindlefetch.koplugin/ui/connection.lua:26
+msgid "There's no internet connection."
+msgstr "目前沒有網際網路連線。"
+
+#: kindlefetch.koplugin/ui/connection.lua:29
+#: kindlefetch.koplugin/ui/errorfixes.lua:129
+#: kindlefetch.koplugin/ui/errorfixes.lua:157
+msgid "Try again"
+msgstr "重試"
+
+#: kindlefetch.koplugin/ui/connection.lua:29
+#: kindlefetch.koplugin/ui/errorfixes.lua:151
+msgid "Turn on Wi-Fi"
+msgstr "開啟 Wi-Fi"
+
+#: kindlefetch.koplugin/ui/diagnostics.lua:159
+msgid "The diagnostics couldn't be saved: %1"
+msgstr "無法儲存診斷報告：%1"
+
+#: kindlefetch.koplugin/ui/diagnostics.lua:163
+msgid "Saved to %1"
+msgstr "已儲存至 %1"
+
+#: kindlefetch.koplugin/ui/diagnostics.lua:171
+msgid "Kindle Fetch diagnostics"
+msgstr "Kindle Fetch 診斷"
+
+#: kindlefetch.koplugin/ui/diagnostics.lua:179
+msgid "Test connection"
+msgstr "測試連線"
+
+#: kindlefetch.koplugin/ui/diagnostics.lua:186
+msgid "Copy"
+msgstr "複製"
+
+#: kindlefetch.koplugin/ui/diagnostics.lua:189
+msgid "Copied"
+msgstr "已複製"
+
+#: kindlefetch.koplugin/ui/diagnostics.lua:193
+#: kindlefetch.koplugin/ui/librarysettings.lua:283
+msgid "Save"
+msgstr "儲存"
+
+#: kindlefetch.koplugin/ui/diagnostics.lua:251
+msgid "Testing the connection to the sites Kindle Fetch uses..."
+msgstr "正在測試與 Kindle Fetch 所使用站點的連線…"
+
+#: kindlefetch.koplugin/ui/diagnostics.lua:259
+msgid "%1 (%2 of %3)"
+msgstr "%1（%2/%3）"
+
+#: kindlefetch.koplugin/ui/downloadlist.lua:94
+msgid "Choose which"
+msgstr "選擇要下載的項目"
+
+#: kindlefetch.koplugin/ui/downloadlist.lua:95
+msgid "Failed"
+msgstr "失敗"
+
+#: kindlefetch.koplugin/ui/downloadprogress.lua:96
+msgid "Hide"
+msgstr "隱藏"
+
+#: kindlefetch.koplugin/ui/downloadprompt.lua:221
+msgid "Download again"
+msgstr "重新下載"
+
+#: kindlefetch.koplugin/ui/downloadprompt.lua:221
+msgid "Download"
+msgstr "下載"
+
+#: kindlefetch.koplugin/ui/downloadprompt.lua:364
+msgid "Format:"
+msgstr "格式："
+
+#: kindlefetch.koplugin/ui/downloadprompt.lua:365
+msgid "Language:"
+msgstr "語言："
+
+#: kindlefetch.koplugin/ui/downloadprompt.lua:366
+msgid "Year"
+msgstr "年份"
+
+#: kindlefetch.koplugin/ui/downloadprompt.lua:367
+msgid "Type"
+msgstr "類型"
+
+#: kindlefetch.koplugin/ui/downloadprompt.lua:558
+msgid "%1 can't be found, so download to"
+msgstr "找不到 %1，改下載至"
+
+#: kindlefetch.koplugin/ui/downloadprompt.lua:560
+msgid "Download to"
+msgstr "下載至"
+
+#: kindlefetch.koplugin/ui/downloadprompt.lua:691
+msgid "Loading full-size cover..."
+msgstr "正在載入高解析度封面…"
+
+#: kindlefetch.koplugin/ui/errorfixes.lua:39
+msgid "Trying encrypted DNS..."
+msgstr "正在嘗試加密 DNS…"
+
+#: kindlefetch.koplugin/ui/errorfixes.lua:46
+msgid "Encrypted DNS can't be reached on this network either, so try another Wi-Fi network"
+msgstr "此網路也無法連線到加密 DNS，請嘗試其他 Wi-Fi 網路"
+
+#: kindlefetch.koplugin/ui/errorfixes.lua:56
+msgid "Turn off encrypted DNS"
+msgstr "關閉加密 DNS"
+
+#: kindlefetch.koplugin/ui/errorfixes.lua:71
+#: kindlefetch.koplugin/ui/zliblogin.lua:78
+msgid "Log in"
+msgstr "登入"
+
+#: kindlefetch.koplugin/ui/errorfixes.lua:79
+msgid "Update curl"
+msgstr "更新 curl"
+
+#: kindlefetch.koplugin/ui/errorfixes.lua:94
+msgid "Use encrypted DNS"
+msgstr "使用加密 DNS"
+
+#: kindlefetch.koplugin/ui/errorfixes.lua:102
+msgid "HTTP Proxy…"
+msgstr "HTTP 代理伺服器…"
+
+#: kindlefetch.koplugin/ui/errorfixes.lua:122
+msgid "Your Libraries…"
+msgstr "你的書庫…"
+
+#: kindlefetch.koplugin/ui/errorfixes.lua:134
+msgid "Report it"
+msgstr "回報問題"
+
+#: kindlefetch.koplugin/ui/feedback.lua:36
+msgid "Report a problem"
+msgstr "回報問題"
+
+#: kindlefetch.koplugin/ui/feedback.lua:37
+msgid "What went wrong, and what were you doing?"
+msgstr "發生了什麼問題？你當時正在做什麼？"
+
+#: kindlefetch.koplugin/ui/feedback.lua:39
+msgid "It's posted on GitHub without your name, for anyone to read, with your device, versions and the latest errors."
+msgstr "這會以匿名方式公開發佈在 GitHub 上，並附上你的裝置資訊、版本與最近的錯誤訊息。"
+
+#: kindlefetch.koplugin/ui/feedback.lua:45
+msgid "Suggest a feature"
+msgstr "提出功能建議"
+
+#: kindlefetch.koplugin/ui/feedback.lua:46
+msgid "What should Kindle Fetch do?"
+msgstr "你希望 Kindle Fetch 新增什麼功能？"
+
+#: kindlefetch.koplugin/ui/feedback.lua:47
+msgid "It's posted on GitHub without your name, for anyone to read, with your device and versions."
+msgstr "這會以匿名方式公開發佈在 GitHub 上，並附上你的裝置資訊與版本。"
+
+#: kindlefetch.koplugin/ui/feedback.lua:99
+msgid "You can send 3 reports a day. What you typed is saved, so you can send it in %1 hour."
+msgstr "每天最多可傳送 3 則回報。你輸入的內容已暫存，可在 %1 小時後再傳送。"
+
+#: kindlefetch.koplugin/ui/feedback.lua:100
+msgid "You can send 3 reports a day. What you typed is saved, so you can send it in %1 hours."
+msgstr "每天最多可傳送 3 則回報。你輸入的內容已暫存，可在 %1 小時後再傳送。"
+
+#: kindlefetch.koplugin/ui/feedback.lua:109
+msgid "There's been a lot of feedback today. What you typed is saved, so you can send it tomorrow."
+msgstr "今天的意見回饋數量較多。你輸入的內容已暫存，明天再傳送即可。"
+
+#: kindlefetch.koplugin/ui/feedback.lua:114
+msgid "Your feedback couldn't be sent: %1"
+msgstr "無法傳送你的意見回饋：%1"
+
+#: kindlefetch.koplugin/ui/feedback.lua:114
+msgid "it isn't being taken right now"
+msgstr "目前暫不接收意見回饋"
+
+#: kindlefetch.koplugin/ui/feedback.lua:126
+msgid "Sending your feedback..."
+msgstr "正在傳送意見回饋…"
+
+#: kindlefetch.koplugin/ui/feedback.lua:151
+msgid "Thank you! It's issue #%1 on Kindle Fetch's GitHub page."
+msgstr "感謝你！這已在 Kindle Fetch 的 GitHub 頁面建立為 Issue #%1。"
+
+#: kindlefetch.koplugin/ui/feedback.lua:196
+msgid "Send"
+msgstr "傳送"
+
+#: kindlefetch.koplugin/ui/feedback.lua:212
+msgid "Include settings and log (names books you looked for)"
+msgstr "附上設定與記錄檔（包含你搜尋過的書名）"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:59
+msgid "Calibre"
+msgstr "Calibre"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:60
+msgid "Calibre-Web"
+msgstr "Calibre-Web"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:61
+msgid "OPDS"
+msgstr "OPDS"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:87
+msgid "Looking for a library at %1..."
+msgstr "正在 %1 尋找書庫…"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:129
+msgid "%1 has been added already. To change it, choose it in Your Libraries."
+msgstr "已新增過 %1。若要修改，請在「你的書庫」中選擇它。"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:149
+msgid "Added %1 to the sites ticked in the search box"
+msgstr "已將 %1 加入搜尋框勾選的站點中"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:180
+msgid "All %1"
+msgstr "全部 %1"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:188
+msgid "This Calibre has several libraries. Which would you like to add?"
+msgstr "此 Calibre 包含多個書庫，你要新增哪一個？"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:209
+msgid "Add a library"
+msgstr "新增書庫"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:211
+msgid "Address, e.g. 192.168.1.10:8080"
+msgstr "網址，例如 192.168.1.10:8080"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:212
+#: kindlefetch.koplugin/ui/librarysettings.lua:270
+msgid "Username, if it needs one"
+msgstr "使用者名稱（如果需要）"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:213
+#: kindlefetch.koplugin/ui/librarysettings.lua:271
+#: kindlefetch.koplugin/ui/zliblogin.lua:64
+msgid "Password"
+msgstr "密碼"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:225
+msgid "Add"
+msgstr "新增"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:231
+#: kindlefetch.koplugin/ui/librarysettings.lua:292
+msgid "Enter the library's address, e.g. 192.168.1.10:8080"
+msgstr "請輸入書庫網址，例如 192.168.1.10:8080"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:242
+msgid "The library couldn't be added: %1"
+msgstr "無法新增書庫：%1"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:266
+msgid "Edit %1"
+msgstr "編輯 %1"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:268
+msgid "Name"
+msgstr "名稱"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:269
+msgid "Address"
+msgstr "網址"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:334
+msgid "The library couldn't be changed: %1"
+msgstr "無法修改書庫：%1"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:347
+msgid "Remove %1 from Kindle Fetch? Its books won't be searched any more."
+msgstr "要從 Kindle Fetch 移除 %1 嗎？之後將不再搜尋它的書籍。"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:348
+#: kindlefetch.koplugin/ui/librarysettings.lua:412
+msgid "Remove"
+msgstr "移除"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:368
+msgid "None"
+msgstr "無"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:377
+msgid "Add a library…"
+msgstr "新增書庫…"
+
+#: kindlefetch.koplugin/ui/librarysettings.lua:405
+msgid "Edit…"
+msgstr "編輯…"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:74
+msgid "Still searching %1…"
+msgstr "仍在搜尋 %1…"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:76
+msgid "Books found there will be added here"
+msgstr "在那裡找到的書籍會加到這裡"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:81
+msgid "Load more"
+msgstr "載入更多"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:100
+msgid "%1 · %2 of %3 books"
+msgstr "%1 · 第 %2/%3 本書"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:104
+msgid "%1+ books"
+msgstr "%1+ 本書"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:104
+msgid "1 book"
+msgid_plural "%1 books"
+msgstr[0] "%1 本書"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:201
+msgid "None of the books shown have “%1” in them."
+msgstr "目前顯示的書籍中沒有包含「%1」的項目。"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:203
+msgid "None of the books found so far have “%1” in them."
+msgstr "目前找到的書籍中沒有包含「%1」的項目。"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:205
+msgid "None of the books found have “%1” in them."
+msgstr "找到的書籍中沒有包含「%1」的項目。"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:226
+msgid "%1 (%2)"
+msgstr "%1（%2）"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:240
+msgid "That would hide every book found."
+msgstr "這會隱藏所有找到的書籍。"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:244
+msgid "That would hide every book"
+msgstr "這會隱藏所有書籍"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:267
+msgid "Look through the books found for"
+msgstr "在找到的書籍中篩選"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:269
+msgid "Title, author or file type"
+msgstr "書名、作者或檔案類型"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:280
+msgid "Look through"
+msgstr "篩選"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:304
+msgid "Search for something else…"
+msgstr "搜尋其他內容…"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:313
+msgid "Looking for “%1”…"
+msgstr "正在篩選「%1」…"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:314
+msgid "Look through the books found…"
+msgstr "篩選找到的書籍…"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:340
+msgid "Show all %1 books"
+msgstr "顯示全部 %1 本書"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:351
+msgid "Change sites, languages or file types…"
+msgstr "變更站點、語言或檔案類型…"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:375
+msgid "Book types…"
+msgstr "書籍類型…"
+
+#: kindlefetch.koplugin/ui/resultsview.lua:390
+msgid "Change the settings, and search again:"
+msgstr "變更設定後重新搜尋："
+
+#: kindlefetch.koplugin/ui/searchbox.lua:36
+msgid "Sites: All"
+msgstr "站點：全部"
+
+#: kindlefetch.koplugin/ui/searchbox.lua:39
+msgid "Sites: None"
+msgstr "站點：無"
+
+#: kindlefetch.koplugin/ui/searchbox.lua:44
+msgid "Sites: All but %1"
+msgstr "站點：除了 %1 以外的全部"
+
+#: kindlefetch.koplugin/ui/searchbox.lua:51
+msgid "Sites: %1 of %2"
+msgstr "站點：%1 / %2"
+
+#: kindlefetch.koplugin/ui/searchbox.lua:53
+msgid "Sites: %1"
+msgstr "站點：%1"
+
+#: kindlefetch.koplugin/ui/searchbox.lua:94
+msgid "Recent"
+msgstr "最近"
+
+#: kindlefetch.koplugin/ui/searchbox.lua:156
+msgid "Search for books"
+msgstr "搜尋書籍"
+
+#: kindlefetch.koplugin/ui/searchbox.lua:263
+msgid "%1 (log in)"
+msgstr "%1（登入）"
+
+#: kindlefetch.koplugin/ui/zliblogin.lua:24
+msgid "Logging in to Z-Library..."
+msgstr "正在登入 Z-Library…"
+
+#: kindlefetch.koplugin/ui/zliblogin.lua:36
+msgid "Logging in to Z-Library failed: %1"
+msgstr "登入 Z-Library 失敗：%1"
+
+#: kindlefetch.koplugin/ui/zliblogin.lua:41
+msgid "Logged in to Z-Library"
+msgstr "已登入 Z-Library"
+
+#: kindlefetch.koplugin/ui/zliblogin.lua:54
+msgid "Log in to Z-Library"
+msgstr "登入 Z-Library"
+
+#: kindlefetch.koplugin/ui/zliblogin.lua:60
+msgid "Email"
+msgstr "電子郵件"
+
+#: kindlefetch.koplugin/ui/zliblogin.lua:85
+msgid "Enter the email and password of your Z-Library account"
+msgstr "請輸入你的 Z-Library 帳號的電子郵件與密碼"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:76
+msgid "the Kindle's own curl couldn't be backed up (%1)"
+msgstr "無法備份 Kindle 內建的 curl（%1）"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:88
+msgid "the new curl couldn't be copied into place (%1)"
+msgstr "無法將新的 curl 複製至目標位置（%1）"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:98
+msgid "the new curl doesn't run on this Kindle, so the old one has been kept"
+msgstr "新的 curl 無法在此 Kindle 上執行，因此已保留舊版本"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:108
+msgid "the old curl couldn't be replaced (%1)"
+msgstr "無法取代舊版的 curl（%1）"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:124
+msgid "Downloading curl %1..."
+msgstr "正在下載 curl %1…"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:131
+msgid "what downloaded isn't the curl %1 that was released"
+msgstr "下載的檔案不是官方發佈的 curl %1"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:137
+msgid "curl couldn't be downloaded (%1)"
+msgstr "無法下載 curl（%1）"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:144
+msgid "the new curl couldn't be made executable (%1)"
+msgstr "無法將新的 curl 設為可執行（%1）"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:151
+msgid "the Kindle's system files couldn't be made writable (%1)"
+msgstr "無法將 Kindle 的系統檔案設為可寫入（%1）"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:177
+msgid ""
+"curl v%1 is installed.\n"
+"Minimum required: v%2\n"
+"\n"
+"Until curl is updated, searches are slower and can't be called off, and books and their covers may not download.\n"
+"\n"
+"Update curl now?"
+msgstr ""
+"目前已安裝 curl v%1。\n"
+"最低需求：v%2\n"
+"\n"
+"在更新 curl 之前，搜尋速度會較慢且無法取消，書籍與封面也可能無法下載。\n"
+"\n"
+"要立即更新 curl 嗎？"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:186
+msgid "Update curl?"
+msgstr "要更新 curl 嗎？"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:207
+#: kindlefetch.koplugin/updater/pluginupdater.lua:544
+msgid "Update"
+msgstr "更新"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:212
+msgid "Updated curl to v%1"
+msgstr "已將 curl 更新至 v%1"
+
+#: kindlefetch.koplugin/updater/curlupdater.lua:214
+msgid "Updating curl failed: %1"
+msgstr "更新 curl 失敗：%1"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:49
+msgid "GitHub isn't answering, as it may have been asked too often from this network. Try again in an hour"
+msgstr "GitHub 沒有回應，可能是此網路短時間內請求次數過多。請一小時後再試"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:69
+msgid "GitHub says: %1"
+msgstr "GitHub 回應：%1"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:69
+msgid "GitHub didn't answer with the releases"
+msgstr "GitHub 未回傳版本清單"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:79
+msgid "the latest release's version can't be read (%1)"
+msgstr "無法讀取最新版本號（%1）"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:106
+msgid "GitHub answered with HTTP error %1"
+msgstr "GitHub 回傳 HTTP 錯誤 %1"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:108
+#: kindlefetch.koplugin/updater/pluginupdater.lua:602
+msgid "GitHub didn't answer"
+msgstr "GitHub 沒有回應"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:185
+msgid "nothing downloaded"
+msgstr "未下載任何內容"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:247
+msgid "Downloading Kindle Fetch v%1..."
+msgstr "正在下載 Kindle Fetch v%1…"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:264
+#: kindlefetch.koplugin/updater/rescue.lua:83
+msgid "it couldn't be downloaded (%1)"
+msgstr "無法下載（%1）"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:300
+msgid "it has links in it, which Kindle Fetch's releases don't"
+msgstr "其中包含連結，這與 Kindle Fetch 的官方發佈檔不符"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:306
+msgid "it couldn't be opened (%1)"
+msgstr "無法開啟（%1）"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:324
+#: kindlefetch.koplugin/updater/pluginupdater.lua:334
+msgid "it couldn't be unzipped (%1)"
+msgstr "無法解壓縮（%1）"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:372
+msgid "it has no Kindle Fetch in it"
+msgstr "其中不包含 Kindle Fetch"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:387
+msgid "the installed version couldn't be moved aside (%1)"
+msgstr "無法暫時移開已安裝的版本（%1）"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:400
+msgid "the new version couldn't be moved into place (%1)"
+msgstr "無法將新版本移至目標位置（%1）"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:408
+msgid "the new version couldn't be moved into place (%1), and the installed version couldn't be put back from %2"
+msgstr "無法將新版本移至目標位置（%1），且無法從 %2 還原原本安裝的版本"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:463
+msgid "Installing Kindle Fetch v%1..."
+msgstr "正在安裝 Kindle Fetch v%1…"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:506
+msgid "Kindle Fetch v%1 is installed, which KOReader will use once it restarts."
+msgstr "Kindle Fetch v%1 已安裝，重新啟動 KOReader 後生效。"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:519
+msgid "1 book is still downloading, which restarting now stops."
+msgid_plural "%1 books are still downloading, which restarting now stops."
+msgstr[0] "仍有 %1 本書正在下載中，立即重新啟動將會中斷下載。"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:532
+msgid "Update Kindle Fetch?"
+msgstr "要更新 Kindle Fetch 嗎？"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:534
+msgid ""
+"Kindle Fetch v%1 is installed.\n"
+"New version available: v%2"
+msgstr ""
+"目前已安裝 Kindle Fetch v%1。\n"
+"有新版本可用：v%2"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:537
+msgid "Skip this version"
+msgstr "略過此版本"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:542
+msgid "Kindle Fetch v%1 won't be offered again, unless you check for updates"
+msgstr "除非你手動檢查更新，否則不會再提示 Kindle Fetch v%1"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:546
+msgid "Updating Kindle Fetch failed: %1"
+msgstr "更新 Kindle Fetch 失敗：%1"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:549
+msgid "Kindle Fetch has updated to v%1, which KOReader will use once it restarts."
+msgstr "Kindle Fetch 已更新至 v%1，重新啟動 KOReader 後生效。"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:562
+msgid "Kindle Fetch can't update itself on a computer"
+msgstr "Kindle Fetch 無法在電腦上自動更新"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:602
+msgid "Checking for updates failed: %1"
+msgstr "檢查更新失敗：%1"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:620
+msgid "Kindle Fetch is up to date"
+msgstr "Kindle Fetch 已是最新版本"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:647
+msgid "Kindle Fetch v%1 is installed already. This installs all of it afresh."
+msgstr "目前已安裝 Kindle Fetch v%1。這會重新安裝整個外掛。"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:651
+msgid "Kindle Fetch v%1 is installed. Once you install v%2 it stays on that, as checking for updates automatically is turned off."
+msgstr "目前已安裝 Kindle Fetch v%1。安裝 v%2 後將會停留在該版本，並關閉自動檢查更新。"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:658
+msgid "To come back, choose “Check for updates” in v%1."
+msgstr "若要切回，請在 v%1 中選擇「檢查更新」。"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:662
+msgid "Install Kindle Fetch v%1 again?"
+msgstr "要重新安裝 Kindle Fetch v%1 嗎？"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:662
+msgid "Install Kindle Fetch v%1?"
+msgstr "要安裝 Kindle Fetch v%1 嗎？"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:668
+msgid "Installing Kindle Fetch failed: %1"
+msgstr "安裝 Kindle Fetch 失敗：%1"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:717
+msgid "Kindle Fetch can't change its version on a computer"
+msgstr "Kindle Fetch 無法在電腦上切換版本"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:729
+msgid "v%1 (installed)"
+msgstr "v%1（已安裝）"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:756
+msgid "Looking up Kindle Fetch's versions..."
+msgstr "正在查詢 Kindle Fetch 的版本清單…"
+
+#: kindlefetch.koplugin/updater/pluginupdater.lua:767
+msgid "Looking up Kindle Fetch's versions failed: %1"
+msgstr "查詢 Kindle Fetch 版本清單失敗：%1"
+
+#: kindlefetch.koplugin/updater/rescue.lua:73
+msgid "it can't be downloaded through a proxy"
+msgstr "無法透過代理伺服器下載"
+
+#: kindlefetch.koplugin/updater/rescue.lua:110
+msgid "there's no room for it, or KOReader's plugins can't be changed"
+msgstr "空間不足，或無法變更 KOReader 的外掛目錄"
+
+#: kindlefetch.koplugin/updater/rescue.lua:117
+msgid "it couldn't be unzipped"
+msgstr "無法解壓縮"
+
+#: kindlefetch.koplugin/updater/rescue.lua:143
+msgid "Downloading the latest Kindle Fetch… (tap to cancel)"
+msgstr "正在下載最新的 Kindle Fetch…（點按以取消）"
+
+#: kindlefetch.koplugin/updater/rescue.lua:156
+msgid "The latest Kindle Fetch is installed, which KOReader will use once it restarts."
+msgstr "最新的 Kindle Fetch 已安裝，重新啟動 KOReader 後生效。"
+
+#: kindlefetch.koplugin/util/backgroundprocess.lua:130
+msgid "could not start downloading"
+msgstr "無法開始下載"
+
+#: kindlefetch.koplugin/util/curltransport.lua:77
+#: kindlefetch.koplugin/util/koreadertransport.lua:19
+msgid "no response"
+msgstr "無回應"
+
+#: kindlefetch.koplugin/util/curltransport.lua:90
+#: kindlefetch.koplugin/util/koreadertransport.lua:57
+msgid "empty response (HTTP %1)"
+msgstr "空回應（HTTP %1）"
+
+#: kindlefetch.koplugin/util/curlutil.lua:21
+msgid "could not write the request for curl"
+msgstr "無法為 curl 寫入請求"
+
+#: kindlefetch.koplugin/util/curlutil.lua:23
+msgid "unsupported protocol"
+msgstr "不支援的通訊協定"
+
+#: kindlefetch.koplugin/util/curlutil.lua:24
+msgid "malformed URL"
+msgstr "URL 格式錯誤"
+
+#: kindlefetch.koplugin/util/curlutil.lua:25
+msgid "could not resolve proxy"
+msgstr "無法解析代理伺服器"
+
+#: kindlefetch.koplugin/util/curlutil.lua:26
+msgid "could not resolve host"
+msgstr "無法解析主機名稱"
+
+#: kindlefetch.koplugin/util/curlutil.lua:27
+msgid "failed to connect to server"
+msgstr "無法連線至伺服器"
+
+#: kindlefetch.koplugin/util/curlutil.lua:28
+msgid "HTTP/2 error"
+msgstr "HTTP/2 錯誤"
+
+#: kindlefetch.koplugin/util/curlutil.lua:29
+msgid "the connection dropped before all of it arrived"
+msgstr "資料尚未接收完成前連線即中斷"
+
+#: kindlefetch.koplugin/util/curlutil.lua:30
+msgid "HTTP range request error"
+msgstr "HTTP 範圍請求錯誤"
+
+#: kindlefetch.koplugin/util/curlutil.lua:31
+msgid "HTTP error response"
+msgstr "HTTP 錯誤回應"
+
+#: kindlefetch.koplugin/util/curlutil.lua:33
+msgid "failed reading local data"
+msgstr "無法讀取本機資料"
+
+#: kindlefetch.koplugin/util/curlutil.lua:34
+msgid "out of memory"
+msgstr "記憶體不足"
+
+#: kindlefetch.koplugin/util/curlutil.lua:35
+msgid "request timed out"
+msgstr "請求逾時"
+
+#: kindlefetch.koplugin/util/curlutil.lua:36
+msgid "the site can't carry on from where the download stopped"
+msgstr "該站點不支援續傳"
+
+#: kindlefetch.koplugin/util/curlutil.lua:37
+msgid "TLS/SSL connection failed"
+msgstr "TLS/SSL 連線失敗"
+
+#: kindlefetch.koplugin/util/curlutil.lua:38
+msgid "transfer was stopped"
+msgstr "傳輸已停止"
+
+#: kindlefetch.koplugin/util/curlutil.lua:39
+msgid "failed to open local file"
+msgstr "無法開啟本機檔案"
+
+#: kindlefetch.koplugin/util/curlutil.lua:40
+msgid "too many redirects"
+msgstr "重新導向次數過多"
+
+#: kindlefetch.koplugin/util/curlutil.lua:41
+msgid "the site's TLS certificate isn't for its address"
+msgstr "站點的 TLS 憑證與其網址不符"
+
+#: kindlefetch.koplugin/util/curlutil.lua:42
+msgid "server returned an empty response"
+msgstr "伺服器傳回空回應"
+
+#: kindlefetch.koplugin/util/curlutil.lua:43
+msgid "failed sending network data"
+msgstr "無法傳送網路資料"
+
+#: kindlefetch.koplugin/util/curlutil.lua:44
+msgid "failed receiving network data"
+msgstr "無法接收網路資料"
+
+#: kindlefetch.koplugin/util/curlutil.lua:45
+msgid "problem with the TLS client certificate"
+msgstr "TLS 用戶端憑證發生問題"
+
+#: kindlefetch.koplugin/util/curlutil.lua:46
+msgid "couldn't use the TLS ciphers asked for"
+msgstr "無法使用要求的 TLS 加密套件"
+
+#: kindlefetch.koplugin/util/curlutil.lua:47
+msgid "TLS certificate verification failed, as when the device's date and time are wrong"
+msgstr "TLS 憑證驗證失敗（常見原因是裝置日期與時間不正確）"
+
+#: kindlefetch.koplugin/util/curlutil.lua:48
+msgid "the site's answer couldn't be read"
+msgstr "無法讀取站點回應"
+
+#: kindlefetch.koplugin/util/curlutil.lua:49
+msgid "the site's page is too big"
+msgstr "站點頁面過大"
+
+#: kindlefetch.koplugin/util/curlutil.lua:50
+msgid "authentication failed"
+msgstr "驗證失敗"
+
+#: kindlefetch.koplugin/util/curlutil.lua:51
+msgid "problem reading the TLS certificates to check sites' against"
+msgstr "讀取用來驗證站點的 TLS 憑證時發生問題"
+
+#: kindlefetch.koplugin/util/curlutil.lua:52
+msgid "requested resource was not found"
+msgstr "找不到請求的資源"
+
+#: kindlefetch.koplugin/util/curlutil.lua:53
+msgid "TLS certificate issuer check failed, as when the device's date and time are wrong"
+msgstr "TLS 憑證簽發者檢查失敗（常見原因是裝置日期與時間不正確）"
+
+#: kindlefetch.koplugin/util/curlutil.lua:54
+msgid "HTTP/2 stream error"
+msgstr "HTTP/2 串流錯誤"
+
+#: kindlefetch.koplugin/util/curlutil.lua:55
+msgid "the proxy turned the connection down"
+msgstr "代理伺服器拒絕連線"
+
+#: kindlefetch.koplugin/util/curlutil.lua:57
+msgid "curl can't be run on this device"
+msgstr "此裝置無法執行 curl"
+
+#: kindlefetch.koplugin/util/curlutil.lua:58
+msgid "curl isn't installed on this device"
+msgstr "此裝置未安裝 curl"
+
+#: kindlefetch.koplugin/util/curlutil.lua:59
+#: kindlefetch.koplugin/util/curlutil.lua:60
+#: kindlefetch.koplugin/util/curlutil.lua:61
+#: kindlefetch.koplugin/util/curlutil.lua:62
+#: kindlefetch.koplugin/util/curlutil.lua:63
+msgid "curl crashed"
+msgstr "curl 當機"
+
+#: kindlefetch.koplugin/util/curlutil.lua:169
+msgid "(curl exit code %1)"
+msgstr "（curl 結束代碼 %1）"
+
+#: kindlefetch.koplugin/util/curlutil.lua:219
+msgid "%1, through the proxy %2"
+msgstr "%1，透過代理伺服器 %2"
+
+#: kindlefetch.koplugin/util/curlutil.lua:626
+msgid "download produced empty file"
+msgstr "下載產生的檔案是空的"
+
+#: kindlefetch.koplugin/util/curlutil.lua:692
+msgid "could not write the list of files for curl"
+msgstr "無法為 curl 寫入檔案清單"
+
+#: kindlefetch.koplugin/util/errors.lua:23
+msgid "request cancelled"
+msgstr "請求已取消"
+
+#: kindlefetch.koplugin/util/errors.lua:25
+msgid "could not start curl"
+msgstr "無法啟動 curl"
+
+#: kindlefetch.koplugin/util/errors.lua:27
+msgid "something went wrong, see crash.log"
+msgstr "發生錯誤，請參閱 crash.log"
+
+#: kindlefetch.koplugin/util/errors.lua:29
+msgid "no internet connection"
+msgstr "無網際網路連線"
+
+#: kindlefetch.koplugin/util/errors.lua:31
+msgid "no internet connection, or this network is blocking the sites"
+msgstr "無網際網路連線，或此網路封鎖了這些站點"
+
+#: kindlefetch.koplugin/util/errors.lua:35
+msgid "another page came instead of the site's, so the Wi-Fi may need logging into first, in a web browser"
+msgstr "收到的不是站點原本的頁面，Wi-Fi 可能需要先在瀏覽器中登入"
+
+#: kindlefetch.koplugin/util/errors.lua:38
+msgid "Z-Library has logged Kindle Fetch out, so log in again"
+msgstr "Z-Library 已將 Kindle Fetch 登出，請重新登入"
+
+#: kindlefetch.koplugin/util/errors.lua:43
+msgid "this Kindle's curl is too old to download books. Update it from Search → Kindle Fetch → Check for updates"
+msgstr "這台 Kindle 的 curl 版本過舊，無法下載書籍。請從「搜尋 → Kindle Fetch → 檢查更新」進行更新"
+
+#: kindlefetch.koplugin/util/errors.lua:51
+msgid "this KOReader is too old to check that the site is the real one. Update KOReader, then try again"
+msgstr "這個 KOReader 版本過舊，無法驗證站點真實性。請更新 KOReader 後再試一次"
+
+#: kindlefetch.koplugin/util/errors.lua:57
+msgid "this KOReader is too old to check that the site is the real one. Update curl from Search → Kindle Fetch → Check for updates, or update KOReader"
+msgstr "這個 KOReader 版本過舊，無法驗證站點真實性。請從「搜尋 → Kindle Fetch → 檢查更新」更新 curl，或更新 KOReader"
+
+#: kindlefetch.koplugin/util/errors.lua:66
+msgid "without an up-to-date curl, the HTTP proxy could read and change this. Turn the proxy off in Kindle Fetch's settings, then try again"
+msgstr "若沒有新版本的 curl，HTTP 代理伺服器可能會讀取並竄改此內容。請在 Kindle Fetch 設定中關閉代理伺服器後再試一次"
+
+#: kindlefetch.koplugin/util/errors.lua:72
+msgid "Library Genesis is blocking automated searches right now, try again later"
+msgstr "Library Genesis 目前正在阻擋自動化搜尋，請稍後再試"
+
+#: kindlefetch.koplugin/util/errors.lua:74
+msgid "Library Genesis is too busy to send books right now, try again in a few minutes"
+msgstr "Library Genesis 目前過於忙碌無法傳送書籍，請幾分鐘後再試"
+
+#: kindlefetch.koplugin/util/errors.lua:75
+msgid "Library Genesis is too busy to search right now, try again in a few minutes"
+msgstr "Library Genesis 目前過於忙碌無法搜尋，請幾分鐘後再試"
+
+#: kindlefetch.koplugin/util/errors.lua:76
+msgid "Library Genesis is blocking automated downloads right now, try again later"
+msgstr "Library Genesis 目前正在阻擋自動化下載，請稍後再試"
+
+#: kindlefetch.koplugin/util/errors.lua:81
+msgid "Library Genesis can't search for words this short or common on their own, so add a longer one, e.g. the author's surname"
+msgstr "Library Genesis 無法單獨搜尋這麼短或常見的字詞，請加上較長的關鍵字（例如作者姓氏）"
+
+#: kindlefetch.koplugin/util/errors.lua:89
+msgid "the site's results couldn't be read, as its pages may have changed, so check for updates to Kindle Fetch"
+msgstr "無法讀取站點的結果，可能是其網頁已改版，請檢查 Kindle Fetch 是否有更新"
+
+#: kindlefetch.koplugin/util/errors.lua:93
+msgid "none of the file types chosen in the settings"
+msgstr "不包含設定中所選的任何檔案類型"
+
+#: kindlefetch.koplugin/util/errors.lua:95
+msgid "it's an audiobook, which Kindle Fetch can't download"
+msgstr "這是有聲書，Kindle Fetch 無法下載"
+
+#: kindlefetch.koplugin/util/errors.lua:97
+msgid "there are several books in this one, so choose which to download"
+msgstr "此項目包含多本書籍，請選擇要下載哪一本"
+
+#: kindlefetch.koplugin/util/errors.lua:102
+msgid "none of Z-Library's addresses can be found on this network, which may be blocking them. Try another Wi-Fi network or DNS server"
+msgstr "此網路找不到任何 Z-Library 網址，可能已被封鎖。請嘗試其他 Wi-Fi 網路或 DNS 伺服器"
+
+#: kindlefetch.koplugin/util/errors.lua:110
+msgid "the library didn't accept the username and password, so check them in Kindle Fetch's settings"
+msgstr "書庫未接受使用者名稱和密碼，請在 Kindle Fetch 設定中確認"
+
+#: kindlefetch.koplugin/util/errors.lua:115
+msgid "the library needs a username and password, so enter them in Kindle Fetch's settings"
+msgstr "此書庫需要使用者名稱和密碼，請在 Kindle Fetch 設定中輸入"
+
+#: kindlefetch.koplugin/util/errors.lua:122
+msgid "the library has stopped letting this device log in for a while, after too many wrong passwords. Wait a few minutes, then try again"
+msgstr "因密碼錯誤次數過多，書庫已暫時禁止此裝置登入。請稍候幾分鐘後再試"
+
+#: kindlefetch.koplugin/util/errors.lua:129
+msgid "the library can't be reached. Check it's running, and that this device is on its network"
+msgstr "無法連線到書庫。請確認書庫正在執行，且此裝置位於相同網路"
+
+#: kindlefetch.koplugin/util/errors.lua:133
+msgid "the library has changed since, so search again"
+msgstr "書庫內容已變更，請重新搜尋"
+
+#: kindlefetch.koplugin/util/errors.lua:137
+msgid "this library only lists series or categories, which Kindle Fetch can't open to find their books"
+msgstr "此書庫只列出系列或分類，Kindle Fetch 無法開啟以查找其中的書籍"
+
+#: kindlefetch.koplugin/util/errors.lua:144
+msgid "none of Library Genesis' sites can be found on this network, which may be blocking them. Try another Wi-Fi network or DNS server"
+msgstr "此網路找不到任何 Library Genesis 站點，可能已被封鎖。請嘗試其他 Wi-Fi 網路或 DNS 伺服器"
+
+#: kindlefetch.koplugin/util/errors.lua:169
+msgid "KOReader's own storage is full, so make some room on it"
+msgstr "KOReader 的儲存空間已滿，請釋出一些空間"
+
+#: kindlefetch.koplugin/util/errors.lua:186
+msgid "%1 didn't answer (%2)"
+msgstr "%1 沒有回應（%2）"
+
+#: kindlefetch.koplugin/util/errors.lua:196
+msgid "none of the sites answered (%1)"
+msgstr "沒有任何站點回應（%1）"
+
+#: kindlefetch.koplugin/util/fileutil.lua:13
+msgid "it's full"
+msgstr "空間已滿"
+
+#: kindlefetch.koplugin/util/fileutil.lua:48
+msgid "no file to write to"
+msgstr "沒有可寫入的檔案"
+
+#: kindlefetch.koplugin/util/fileutil.lua:52
+msgid "nothing to write"
+msgstr "沒有要寫入的內容"
+
+#: kindlefetch.koplugin/util/fileutil.lua:113
+msgid "no folder to remove"
+msgstr "沒有要移除的資料夾"
+
+#: kindlefetch.koplugin/util/fileutil.lua:140
+msgid "it doesn't exist"
+msgstr "不存在"
+
+#: kindlefetch.koplugin/util/fileutil.lua:149
+msgid "it can't be written to (%1)"
+msgstr "無法寫入（%1）"
+
+#: kindlefetch.koplugin/util/guard.lua:22
+msgid "Kindle Fetch: %1"
+msgstr "Kindle Fetch：%1"
+
+#: kindlefetch.koplugin/util/httputil.lua:20
+msgid "the proxy needs a user name and password"
+msgstr "代理伺服器需要使用者名稱和密碼"
+
+#: kindlefetch.koplugin/util/koreadertransport.lua:141
+msgid "could not write the file: %1"
+msgstr "無法寫入檔案：%1"
